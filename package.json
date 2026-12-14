@@ -1,0 +1,1 @@
+{"license":"MIT","name":"best-fishing-game-20261213-1200-v4","private":true,"scripts":{"build":"node main.ts","start":"node serve.ts"},"type":"module","version":"4.0.0"}
